@@ -4,7 +4,7 @@ const Hero = () => {
     return (
         <>
             {/* Texto */}
-            <div className="md:w-1/2 text-center md:text-left space-y-8 max-w-xl animate-fadeUp">
+            <div className="md:w-1/2 text-center md:text-left mt-8 space-y-8 max-w-xl animate-fadeUp">
                 <h1 className="text-5xl font-extrabold tracking-tight text-gray-900">
                     Hola, soy{" "}
                     <span className="text-indigo-600 underline decoration-indigo-400 decoration-4">
