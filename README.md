@@ -1,12 +1,36 @@
-# React + Vite
+# Jonathan Fajardo — Portfolio profesional
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfolio en español construido con React 19, Vite, Tailwind CSS y CSS personalizado. Incluye PetMatch y Vianda App, trayectoria, servicios, tecnologías, contacto y CV PDF actualizado.
 
-Currently, two official plugins are available:
+## Ejecutar localmente
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```bash
+npm ci
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Comprobar
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+## Actualizar el repositorio existente
+
+1. Guardá una copia de seguridad o creá una rama antes de reemplazar archivos.
+2. Extraé el ZIP en la carpeta del portfolio existente; no borres la carpeta oculta `.git`.
+3. Ejecutá `npm ci`, `npm run dev` y `npm run build`. Revisá el contenido y el CV.
+4. Hacé commit y push a la rama conectada a Vercel cuando estés conforme.
+
+La configuración original de Vite se conserva. Vercel debe usar el comando `npm run build` y la carpeta de salida `dist`.
+
+## Personalización
+
+- `src/App.jsx`: contenido, enlaces y estructuras.
+- `src/index.css`: diseño, tipografía local y responsive.
+- `public/cv-jfajardo.pdf`: CV.
+- `index.html`: SEO, idioma y metadatos.
+
+Los paneles de PetMatch y Vianda utilizan los iconos y las piezas promocionales entregadas por Jonathan, sin modificar sus imágenes. Los recursos se guardan en `public/apps/` y se pueden ampliar desde la galería.
